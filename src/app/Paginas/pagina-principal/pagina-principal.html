@@ -1,0 +1,18 @@
+<div class="container">
+    <div class="form-box">
+        <form #frm="ngForm" (ngSubmit)="fazerLogin()" >
+            <h2>CRM</h2>
+            <label>E-mail</label>
+            <input type="email" name="email" id="email" [(ngModel)]="email" />
+
+            <label>Senha</label>
+            <input type="password" name="password" id="password" [(ngModel)]="password" />
+
+            <button class="btn btn-primary" type="submit">Login</button>
+        </form>
+        <div>
+            <p>Se ainda não se cadastrou <span>clique aqui.</span></p>
+        </div>
+
+    </div>
+</div>
